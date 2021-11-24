@@ -1,0 +1,1 @@
+This page will contain info about issues and corresponding cards on the project board
