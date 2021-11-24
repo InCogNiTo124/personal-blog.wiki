@@ -1,5 +1,11 @@
 # Handling issues
 
+## When to create an issue
+
+Preferably only for necessary features or bug fixes.
+
+For nice-to-have features, use [project board](project-board) Ideas column.
+
 ## Issue Creation
 
 Name of the issue should be concise.
