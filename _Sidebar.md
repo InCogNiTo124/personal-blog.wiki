@@ -1,8 +1,7 @@
 <details>
     <summary>Home</summary>
 
-    <ul>
-        <li>Something</li>
-        <li>Else</li>
-    </ul>
+* Something
+* Else
 </details>
+
